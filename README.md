@@ -1,23 +1,23 @@
-### Hi there, I'm Sejong Yang 👋
+### Hi there, I'm Sejong Yang
 
-Learner, Developer, and Researcher. I build multimodal foundation models and enjoy turning research ideas into things that actually run.
+Learner, developer, and researcher. I like turning research ideas into things that actually run.
 
-🔭 I'm an **AI Scientist at [LG AI Research](https://www.lgresearch.ai/) (EXAONE Lab)**, working on **EXAONE 5.0** (a MoE multimodal LLM with image & video understanding) and the next-generation sovereign model **K-EXAONE 3**, focusing on **Video & Document Understanding**. I was a Core Contributor to [K-EXAONE 2.0](https://arxiv.org/abs/2608.04505) and [EXAONE 4.5](https://arxiv.org/abs/2604.08644), and a Contributor to [K-EXAONE](https://arxiv.org/abs/2601.01739) — and we're [always hiring](https://www.lgresearch.ai/careers/view?seq=176).
+I'm an **AI Scientist at [LG AI Research](https://www.lgresearch.ai/) (EXAONE Lab)**. I work on multimodal foundation models for video and document understanding, and on post-training and reproducible evaluation for long-horizon coding agents.
 
-🎓 I earned my **Ph.D. in Computer Science from Yonsei University**, advised by Prof. Seon Joo Kim, on efficient generative vision. Previously interned at **Adobe Research** and **NAVER**.
+I was a core contributor to [K-EXAONE 2.0](https://arxiv.org/abs/2608.04505) and [EXAONE 4.5](https://arxiv.org/abs/2604.08644), and a contributor to [K-EXAONE](https://arxiv.org/abs/2601.01739).
 
-#### 🔬 Research Interests
-- Multimodal large language models (image & video understanding)
-- Generative vision models (Diffusion, GAN, NeRF) and face modeling
-- Long-horizon coding agents, post-training, and reproducible evaluation
+#### Things you can run
 
-#### 🛠️ Tech Stack
-`Python` · `PyTorch` · `Megatron` · `Diffusers` · `Docker` · `GCP`
+- **[ClaudeCODEXaone](https://github.com/kingsj0405/ClaudeCODEXaone)** · My Claude Code setup for asking Codex and K-EXAONE to review the same design independently and comparing their answers.
+- **[Kiriko](https://github.com/kiungjung/Kiriko)** · The research artifact for our work on compiling shell scripts for policy-constrained execution (CGO 2027, to appear).
+- **[DIFE](https://github.com/kingsj0405/DIFE)** · Code for Dense Interspecies Face Embedding, our work on finding correspondences between faces across species (NeurIPS 2022).
 
-#### 📫 Where to find me
-- 🌐 **Homepage:** [yangspace.co.kr](https://yangspace.co.kr/)
-- 📝 Blog: [blog.yangspace.co.kr](https://blog.yangspace.co.kr/)
-- 🎓 Google Scholar: [profile](https://scholar.google.com/citations?user=qnIiorsAAAAJ)
-- 💼 LinkedIn: [sejong-yang](https://www.linkedin.com/in/sejong-yang-242696116/)
+#### What I've been thinking about
 
-For CV, publications, and projects, see my [homepage](https://yangspace.co.kr/).
+How do you check whether a coding agent actually solved a task without giving away the answer? I wrote about designing graders for terminal agents in [채점할 수 없는 문제는 문제가 아니다](https://blog.yangspace.co.kr/c1bd3a52-620c-4f18-b25f-cecbac5bb6e0). I write in Korean on [my blog](https://blog.yangspace.co.kr/) and send an occasional [essay letter](https://maily.so/bismute).
+
+I earned my Ph.D. in Computer Science at Yonsei University, where I studied efficient generative vision with Prof. Seon Joo Kim. I also interned at Adobe Research and NAVER.
+
+**Tools:** Python · PyTorch · Megatron · Diffusers · Docker · GCP
+
+[Homepage & CV](https://yangspace.co.kr/) · [Google Scholar](https://scholar.google.com/citations?user=qnIiorsAAAAJ) · [LinkedIn](https://www.linkedin.com/in/sejong-yang-242696116/) · [Join EXAONE Lab](https://www.lgresearch.ai/careers/view?seq=176)
